@@ -115,4 +115,3 @@ jobs:
           enable_keepalive: false
           retry_count: 3
           retry_wait_time: 10
-          gh_token: ${{ steps.app-token.outputs.token }}
