@@ -111,7 +111,14 @@ jobs:
           max_post_count: 3
           date_format: "dd mmm yyyy"
           template: "- $url$ | $date$newline"
-          commit_message: "Update recent blog posts"
           enable_keepalive: false
           retry_count: 3
           retry_wait_time: 10
+          skip_commit: true
+
+      - name: Commit and push only if README changed
+        run: |
+          git config user.name "username-profile-updater[bot]"
+          git config user.email "username-profile-updater[bot]@github.com"
+          git add README.md
+          git diff --staged --quiet || (git commit -m "Update recent blog posts"
