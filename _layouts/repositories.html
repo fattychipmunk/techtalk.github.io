@@ -1,0 +1,38 @@
+---
+layout: page
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/repositories.css' | relative_url }}">
+
+{{ content }}
+
+<div class="repo-filter-panel">
+  <div class="repo-search-row">
+    <input type="text" id="repo-search" placeholder="Search repositories by name, description, or topic..." />
+  </div>
+
+  <div class="repo-pill-group" id="status-pills">
+    <span class="repo-group-label">Status:</span>
+    <button type="button" class="repo-filter-btn active" data-val="all">All</button>
+    <button type="button" class="repo-filter-btn" data-val="active">Active</button>
+    <button type="button" class="repo-filter-btn" data-val="archived">Archived</button>
+  </div>
+
+  <div class="repo-pill-group" id="lang-pills">
+    <span class="repo-group-label">Language:</span>
+    <button type="button" class="repo-filter-btn active" data-val="">All</button>
+  </div>
+
+  <div class="repo-pill-group" id="topic-pills" style="display:none;">
+    <span class="repo-group-label">Topics:</span>
+    <button type="button" class="repo-filter-btn active" data-val="">All</button>
+  </div>
+</div>
+
+<div id="github-repos-container"
+     data-username="{{ page.github_username | default: site.github.username }}"
+     data-per-page="{{ page.per_page | default: 12 }}">
+  <p>Loading repositories...</p>
+</div>
+
+<script src="{{ '/assets/js/repositories.js' | relative_url }}" defer></script>

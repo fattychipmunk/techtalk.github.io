@@ -1,0 +1,162 @@
+.repo-filter-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.5rem;
+  padding: 1rem;
+  border: 1px solid var(--main-border-color, #dee2e6);
+  border-radius: 0.65rem;
+  background: var(--card-bg, transparent);
+}
+.repo-search-row {
+  display: flex;
+  width: 100%;
+}
+.repo-search-row input {
+  width: 100%;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--main-border-color, #dee2e6);
+  border-radius: 0.5rem;
+  background: var(--main-bg, transparent);
+  color: var(--text-color, inherit);
+  font-size: 0.9rem;
+}
+.repo-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.repo-group-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.75;
+  margin-right: 0.25rem;
+  min-width: 65px;
+}
+.repo-filter-btn {
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--main-border-color, #dee2e6);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-color, inherit);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.repo-filter-btn:hover {
+  border-color: var(--link-color, #007bff);
+}
+.repo-filter-btn.active {
+  background: var(--link-color, #007bff);
+  border-color: var(--link-color, #007bff);
+  color: #fff;
+  font-weight: 600;
+}
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--main-border-color, #dee2e6);
+  border-radius: 0.65rem;
+  background: var(--card-bg, transparent);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.repo-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.repo-card.pinned {
+  border-left: 3px solid var(--link-color, #007bff);
+}
+.repo-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.repo-card-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+  word-break: break-word;
+}
+.repo-desc {
+  font-size: 0.88rem;
+  opacity: 0.85;
+  margin-bottom: 0.85rem;
+  line-height: 1.45;
+}
+.repo-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+.repo-pill {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--main-border-color, #dee2e6);
+  opacity: 0.9;
+}
+.repo-meta {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.85rem;
+  font-size: 0.82rem;
+  opacity: 0.85;
+  border-top: 1px solid var(--main-border-color, #dee2e6);
+  padding-top: 0.65rem;
+}
+.repo-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+}
+.repo-lang-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.repo-stats {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+.repo-stat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.repo-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+.repo-pagination button {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--main-border-color, #dee2e6);
+  border-radius: 0.5rem;
+  background: var(--card-bg, transparent);
+  color: var(--text-color, inherit);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.repo-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

@@ -110,7 +110,7 @@ jobs:
           feed_list: "https://jcr7.net/feed.xml"
           max_post_count: 3
           date_format: "dd mmm yyyy"
-          template: "- $url$ | $date$newline"
+          template: "- [$title]($url)"
           enable_keepalive: false
           retry_count: 3
           retry_wait_time: 10
