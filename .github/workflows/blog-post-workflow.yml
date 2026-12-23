@@ -24,7 +24,7 @@ jobs:
       - name: Update recent posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://YOUR-BLOG-DOMAIN/feed.xml"
+          feed_list: "https://jcr7.net/feed.xml"
           max_post_count: 3
           date_format: "dd mmm yyyy"
           template: "- $url | $date$newline"
